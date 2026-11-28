@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #3c4856;
+}
+
+/* Navbar using inline / inline-block (no Flexbox) */
+.navbar {
+  width: 100vw;
+  height: 8vh;
+  padding: 0 5vw;
+  margin-top: 2vh;
+  background-color: #fcfdfd;
+  border-bottom: 1px solid #f0f3f6;
+  font-size: 0;
+}
+
+.nav-left,
+.nav-center,
+.nav-right {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 1rem;
+}
+
+.nav-left {
+  width: 20vw;
+  text-align: left;
+}
+
+.logo {
+  display: inline;
+  text-decoration: none;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #3a4654;
+}
+
+.nav-center {
+  width: 50vw;
+  text-align: center;
+}
+
+.nav-links {
+  display: inline;
+  list-style: none;
+}
+
+.nav-links li {
+  display: inline;
+  margin: 0 1.2vw;
+}
+
+.nav-links a {
+  display: inline;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #6c7886;
+}
+
+.nav-links a:hover {
+  color: #16a3ff;
+}
+
+.nav-right {
+  width: 20vw;
+  text-align: right;
+}
+
+.user-badge {
+  display: inline-block;
+  background-color: #e8f5ff;
+  color: #1da1f2;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.8vh 1.3vw;
+  border-radius: 6px;
+}
+
+/* Hero Section fitted to viewport without scrolling */
+.hero {
+  width: 100vw;
+  height: 90vh;
+  padding: 0 8vw;
+  font-size: 0;
+}
+
+.hero-left,
+.hero-right {
+  display: inline-block;
+  vertical-align: middle;
+  height: 90vh;
+  font-size: 1rem;
+}
+
+.hero-left {
+  width: 46vw;
+  padding-top: 16vh;
+  padding-right: 3vw;
+}
+
+.hero-heading {
+  font-size: 3.1vw;
+  line-height: 1.22;
+  font-weight: 700;
+  color: #43505e;
+  margin-bottom: 2.5vh;
+}
+
+.hero-heading .highlight {
+  color: #19a7ff;
+}
+
+.hero-description {
+  font-size: 1.05vw;
+  line-height: 1.6;
+  color: #8b95a1;
+  max-width: 36vw;
+  margin-bottom: 4vh;
+}
+
+.cta-button {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #19a7ff;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 1.6vh 2.2vw;
+  border-radius: 8px;
+  box-shadow: 0 8px 18px rgba(25, 167, 255, 0.22);
+}
+
+.cta-button:hover {
+  background-color: #0b95eb;
+}
+
+.hero-right {
+  width: 38vw;
+  text-align: center;
+  line-height: 90vh;
+}
+
+.hero-image {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 34vw;
+  max-height: 68vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
